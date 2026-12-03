@@ -1,0 +1,9 @@
+id;manager;region;amount;expected
+S1;Ivanov;Moscow;150000;false
+S2;Petrova;SPb;92000;false
+S3;Ivanov;Moscow;240000;true
+S4;Lee;Kazan;45000;false
+S5;Petrova;SPb;199999;false
+S6;Ivanov;Kazan;200000;true
+S7;Lee;Moscow;200001;true
+S8;Petrova;Kazan;180000;false
